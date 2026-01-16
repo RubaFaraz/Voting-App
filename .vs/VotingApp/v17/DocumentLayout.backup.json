@@ -1,0 +1,404 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\winners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\winners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\winners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\winners.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\candidateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\candidateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\candidateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\candidateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|c:\\users\\umar khan\\source\\repos\\votingapp\\votingapp\\upcomingelection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\upcomingelection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|c:\\users\\umar khan\\source\\repos\\votingapp\\votingapp\\upcomingelection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\upcomingelection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\studentdb2.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\studentdb2.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|c:\\users\\umar khan\\source\\repos\\votingapp\\votingapp\\updateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\updateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\updateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\updateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\votingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\votingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\votingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\votingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\studentdb2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\studentdb2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\votingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{364BB705-189C-41E7-A6FB-7A86933FD24B}|VotingApp\\VotingApp.csproj|solutionrelative:votingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Winners.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Winners.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Winners.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Winners.cs*",
+              "RelativeToolTip": "VotingApp\\Winners.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAA9wD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-19T21:20:16.664Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashBoard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\DashBoard.cs",
+              "RelativeDocumentMoniker": "VotingApp\\DashBoard.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\DashBoard.cs [Design]",
+              "RelativeToolTip": "VotingApp\\DashBoard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T19:49:59.993Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Candidateinfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Candidateinfo.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Candidateinfo.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Candidateinfo.cs [Design]",
+              "RelativeToolTip": "VotingApp\\Candidateinfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T05:05:22.246Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Candidateinfo.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Candidateinfo.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Candidateinfo.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Candidateinfo.cs",
+              "RelativeToolTip": "VotingApp\\Candidateinfo.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEQAAAA4AQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T05:24:09.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Feedback.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Feedback.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Feedback.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Feedback.cs [Design]",
+              "RelativeToolTip": "VotingApp\\Feedback.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T08:27:39.968Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Winners.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Winners.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Winners.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Winners.cs [Design]*",
+              "RelativeToolTip": "VotingApp\\Winners.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-19T21:14:49.474Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpcomingElection.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\UpcomingElection.cs",
+              "RelativeDocumentMoniker": "VotingApp\\UpcomingElection.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\UpcomingElection.cs",
+              "RelativeToolTip": "VotingApp\\UpcomingElection.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T07:00:22.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpcomingElection.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\UpcomingElection.cs",
+              "RelativeDocumentMoniker": "VotingApp\\UpcomingElection.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\UpcomingElection.cs [Design]",
+              "RelativeToolTip": "VotingApp\\UpcomingElection.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T06:12:39.151Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Signin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Signin.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Signin.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Signin.cs [Design]",
+              "RelativeToolTip": "VotingApp\\Signin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T14:51:08.706Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentDB2.dbml",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\StudentDB2.dbml",
+              "RelativeDocumentMoniker": "VotingApp\\StudentDB2.dbml",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\StudentDB2.dbml",
+              "RelativeToolTip": "VotingApp\\StudentDB2.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-01-03T19:19:20.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashBoard.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\DashBoard.cs",
+              "RelativeDocumentMoniker": "VotingApp\\DashBoard.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\DashBoard.cs",
+              "RelativeToolTip": "VotingApp\\DashBoard.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAkwJcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:23:53.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Updateinfo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Updateinfo.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Updateinfo.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Updateinfo.cs [Design]",
+              "RelativeToolTip": "VotingApp\\Updateinfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T19:45:20.548Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Updateinfo.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Updateinfo.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Updateinfo.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Updateinfo.cs",
+              "RelativeToolTip": "VotingApp\\Updateinfo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T20:21:01.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Feedback.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Feedback.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Feedback.cs",
+              "RelativeToolTip": "VotingApp\\Feedback.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAlwIEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T20:49:37.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VotingForm.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\VotingForm.cs",
+              "RelativeDocumentMoniker": "VotingApp\\VotingForm.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\VotingForm.cs",
+              "RelativeToolTip": "VotingApp\\VotingForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwFQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T16:57:46.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form2.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Form2.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form2.cs [Design]",
+              "RelativeToolTip": "VotingApp\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T16:52:33.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VotingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\VotingForm.cs",
+              "RelativeDocumentMoniker": "VotingApp\\VotingForm.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\VotingForm.cs [Design]",
+              "RelativeToolTip": "VotingApp\\VotingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T20:23:37.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form2.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Form2.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form2.cs",
+              "RelativeToolTip": "VotingApp\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T19:14:07.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Signin.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Signin.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Signin.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Signin.cs",
+              "RelativeToolTip": "VotingApp\\Signin.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T16:32:52.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form1.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form1.cs [Design]",
+              "RelativeToolTip": "VotingApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T14:41:52.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentDB2.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\StudentDB2.designer.cs",
+              "RelativeDocumentMoniker": "VotingApp\\StudentDB2.designer.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\StudentDB2.designer.cs",
+              "RelativeToolTip": "VotingApp\\StudentDB2.designer.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAgwPsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T16:28:40.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashBoard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\DashBoard.Designer.cs",
+              "RelativeDocumentMoniker": "VotingApp\\DashBoard.Designer.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\DashBoard.Designer.cs",
+              "RelativeToolTip": "VotingApp\\DashBoard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T23:36:30.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form1.cs",
+              "RelativeDocumentMoniker": "VotingApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\Umar Khan\\source\\repos\\VotingApp\\VotingApp\\Form1.cs",
+              "RelativeToolTip": "VotingApp\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T14:46:43.93Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
